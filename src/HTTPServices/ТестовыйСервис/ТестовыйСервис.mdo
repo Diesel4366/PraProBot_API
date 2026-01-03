@@ -22,7 +22,7 @@
         <value>POST</value>
       </synonym>
       <httpMethod>POST</httpMethod>
-      <handler>TestFunctionPOST</handler>
+      <handler>ТестовыйСервисPOST</handler>
     </methods>
     <methods uuid="cf2d1ea9-d651-4190-8320-805d861de17f">
       <name>GET</name>
