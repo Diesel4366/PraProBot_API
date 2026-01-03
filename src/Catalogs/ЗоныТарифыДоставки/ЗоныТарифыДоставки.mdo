@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0568137e-683b-492c-9f3f-a9f117ff3231" extendedConfigurationObject="fdf0dbd2-df2a-482c-859f-24035b6e310f">
+  <producedTypes>
+    <objectType typeId="43100f52-58e2-4461-af4c-e010b21543a3" valueTypeId="62fe4f0e-3cbe-45d4-aa08-e8fd0846a973"/>
+    <refType typeId="dfd53544-1ea5-4bc4-9554-dc1993fc466d" valueTypeId="70869ba6-22b4-4abc-87d3-0b39f3273fad"/>
+    <selectionType typeId="82376270-24ae-436f-8f08-9cf83e50c233" valueTypeId="6f3ac367-51ed-4ec1-bc2a-035db6de55d0"/>
+    <listType typeId="82767ede-b7a6-4609-8303-f03914667f70" valueTypeId="a01236c1-352b-457a-92da-dac87bccc706"/>
+    <managerType typeId="62dcc5fe-a846-494e-a178-a91dba14b79e" valueTypeId="19526dab-3824-476a-9dd2-5727d002efc9"/>
+  </producedTypes>
+  <name>ЗоныТарифыДоставки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

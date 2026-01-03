@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="408b836a-9543-4791-8ba6-2368eb393510">
+  <producedTypes>
+    <selectionType typeId="a3677cbc-5244-4d95-978f-bae6ffd2286d" valueTypeId="deee8bee-303e-4d13-b347-14d7081f4c0a"/>
+    <listType typeId="38082008-97de-4faa-b2cd-5a6f62b80b19" valueTypeId="5bcfa946-b846-4448-a182-96c6dfb9d348"/>
+    <managerType typeId="a4aa1467-f6a1-4f3b-86bc-dc4b7720c244" valueTypeId="c3ff05ef-7edc-47ed-9059-01236c7ba787"/>
+    <recordSetType typeId="461031bc-d4cf-4d25-bbf2-2aac887be929" valueTypeId="315f3b6b-838b-4c1b-8fe7-af9c6de537c3"/>
+    <recordKeyType typeId="605a3665-960d-4956-a6bc-d7ee9c4d8adf" valueTypeId="6772a3c8-635a-4967-87e8-32528db68905"/>
+    <recordType typeId="d308733d-b091-4098-b2e6-ac490f69cc41" valueTypeId="4a5620dc-583d-4f3a-b626-0d763ce8aef7"/>
+    <recordManagerType typeId="d0b11dc0-9b17-4291-8e48-43174faeffe8" valueTypeId="5b1c1a0b-7c6d-4d8e-b0fa-749534daabbe"/>
+  </producedTypes>
+  <name>SKU</name>
+  <synonym>
+    <key>ru</key>
+    <value>SKU</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="d663175d-247a-4d41-a4ca-a5bcacb586b5">
+    <name>КодSKU</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код SKU</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="c9d76b41-9d46-4698-ba7f-349b3699f9da">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

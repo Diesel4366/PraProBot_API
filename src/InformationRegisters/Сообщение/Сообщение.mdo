@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c82389ba-e434-43f5-a451-45c70eaa5ea5">
+  <producedTypes>
+    <selectionType typeId="3a599ca2-7c8a-4c7c-a88b-fde2724116ea" valueTypeId="cd71a071-c8ba-4551-861a-3dd847a4bbd5"/>
+    <listType typeId="bc53bdf4-7aca-49af-9f6e-8a0b561c88a1" valueTypeId="8f695d38-13a2-437f-a016-2cc2cdcd39a8"/>
+    <managerType typeId="ca8a831a-be23-406d-938a-be8301632600" valueTypeId="b0529958-7c9c-45d6-8845-3c592fe5d0ed"/>
+    <recordSetType typeId="13934b17-390d-4971-8b36-0155bfe64233" valueTypeId="5e501029-16a1-49f8-b980-7e8ee5da31da"/>
+    <recordKeyType typeId="594999f2-92a3-45ec-ad4b-58a718ad1770" valueTypeId="f87fa3b3-68db-4ef0-87dc-3a20b2c632dc"/>
+    <recordType typeId="af9999e6-e7ae-4136-af86-5534205f6c90" valueTypeId="cc8c17f4-55ee-4688-93c5-720c48e14ffc"/>
+    <recordManagerType typeId="dce0a8a5-0075-4221-ab25-a68630fe8896" valueTypeId="4cdcc6b9-f9a8-46be-b112-b25ab339c515"/>
+  </producedTypes>
+  <name>Сообщение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщение</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="6ff3c2fa-8691-4133-abc6-e2ce111503c4">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+</mdclass:InformationRegister>

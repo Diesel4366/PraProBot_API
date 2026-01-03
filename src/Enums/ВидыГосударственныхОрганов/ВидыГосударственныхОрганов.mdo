@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="cac3ec9e-47a6-4c8f-bd1c-26b3d1cb66d4" extendedConfigurationObject="401c0c14-766c-49a6-abf1-dd5886eba9f9">
+  <producedTypes>
+    <refType typeId="f5db3bd2-8c42-468f-a20d-ffc6a5969168" valueTypeId="72de9f04-3133-4377-bc61-b3b59e38b1b1"/>
+    <listType typeId="377ec350-a67d-46cd-9f0b-297336dd8c66" valueTypeId="b8717abe-7928-453c-a407-c0b1cfee143f"/>
+    <managerType typeId="ef6e24f4-a1e6-4a20-9123-b786aa82d4d4" valueTypeId="5bdf8b74-2464-4c1b-bc3e-681ceebfd7b4"/>
+  </producedTypes>
+  <name>ВидыГосударственныхОрганов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

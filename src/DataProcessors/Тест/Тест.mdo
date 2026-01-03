@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c137bd1a-57cd-4750-8e74-c4d01712dbe4">
+  <producedTypes>
+    <objectType typeId="e6e89ee4-21bc-4524-8f69-bea5b2c478b5" valueTypeId="1a6724e6-5249-411a-a19c-75eca0c1ffcf"/>
+    <managerType typeId="dfd31059-7e5e-4d5a-a054-7843f3f1776a" valueTypeId="d5e3b4d7-a4ab-4023-adab-a08a6419f693"/>
+  </producedTypes>
+  <name>Тест</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тест</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.Тест.Form.Форма</defaultForm>
+  <attributes uuid="46724d80-3244-47e9-b5bf-b3a83626095f">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="df2b0fb5-ca86-4bac-8a70-e2308a5faa54">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

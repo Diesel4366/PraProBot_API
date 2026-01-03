@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="31e72a5b-1c0d-45fb-bd65-365466ce238f" extendedConfigurationObject="9650cee0-43d9-437e-94cb-98135702b751">
+  <producedTypes>
+    <refType typeId="07baf2e3-b044-40e7-a7e2-4ec8281fef66" valueTypeId="c7147e2b-2629-44aa-80de-d008800337fc"/>
+    <listType typeId="d61936f1-74ff-4f9c-8ca7-95ec7b8d6af3" valueTypeId="94bd7616-2323-4238-b510-f413884e30b3"/>
+    <managerType typeId="bf211f4c-d61e-4b32-bba3-65378a0fb0ad" valueTypeId="d39d1a18-f78b-4beb-80c3-a0f02643f35f"/>
+  </producedTypes>
+  <name>ВидыКиЗГИСМ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0476172b-584f-4634-b122-679b250f5cee">
+  <producedTypes>
+    <objectType typeId="1fb6c9ad-624c-4198-a243-6beda03d13c5" valueTypeId="d200f452-08fe-4d91-b7cc-f886a06458ae"/>
+    <refType typeId="69e16623-2638-42a6-bf01-700438f01644" valueTypeId="c28a6c86-c010-4f03-b050-4982dcb7c544"/>
+    <selectionType typeId="bd064429-01b4-4f93-bd1c-922b07f76ea2" valueTypeId="a2200ed9-354a-4415-95ad-7992ffd3891b"/>
+    <listType typeId="0e568770-74a5-4323-aede-b74618af2432" valueTypeId="a286805a-b8bf-4a1b-9517-837dd45aa73f"/>
+    <managerType typeId="e96a9f35-626d-40a6-aa41-eb237507314e" valueTypeId="bfed3053-4d70-4992-b1fb-bd26166301ba"/>
+  </producedTypes>
+  <name>Сообщение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщение</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Сообщение.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Сообщение.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="15305852-54f3-4b4a-a767-78476b86971a">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

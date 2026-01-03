@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="218b387d-08ec-4c7d-a4e9-d81be1513d11" extendedConfigurationObject="be3cc144-3191-4043-9c1d-19e80d4f3d04">
+  <producedTypes>
+    <refType typeId="bccf0187-dff4-4760-ad4c-d10908a7610a" valueTypeId="7223cb32-b350-4a77-b110-a2b7a0a236da"/>
+    <listType typeId="db4a58db-f3c8-4f4d-9467-9e2fbc932252" valueTypeId="9cb27bbe-3942-444c-912e-8b93e0a0a98f"/>
+    <managerType typeId="06610107-3723-4ce6-8a1a-d73550dacba2" valueTypeId="1ad09ea6-3cbf-4d5f-8cd1-72adb6123844"/>
+  </producedTypes>
+  <name>РазмерыКиЗГИСМ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

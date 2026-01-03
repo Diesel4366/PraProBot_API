@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7b2b8deb-b943-4e15-981f-fc3d998930df" extendedConfigurationObject="5978aaee-45ea-4975-9863-5cb7557adeab">
+  <producedTypes>
+    <objectType typeId="de62d9b3-6736-4c67-9755-829511a3375a" valueTypeId="bef218c9-15b7-4079-9389-3c11b5de6ae8"/>
+    <refType typeId="f3166fdc-1a6e-40bc-b3d1-5b8b9a864f92" valueTypeId="2bd9e69c-dd69-4b95-bc9c-b9316276fd34"/>
+    <selectionType typeId="7c0b7826-999f-4b03-b235-2820ba517805" valueTypeId="0a3e429f-7b68-4fa5-b42e-9e1b94ebeb46"/>
+    <listType typeId="d557d8af-ac10-427a-a351-82efe1a48c5f" valueTypeId="fb2d0515-ee27-4d08-b7f8-9a96d156e8a6"/>
+    <managerType typeId="30b5ec48-d9b0-4fda-b12a-eb18a9427e3e" valueTypeId="3474f890-8b29-427e-8142-fe82d466c588"/>
+  </producedTypes>
+  <name>ИсточникиПривлеченияПокупателей</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

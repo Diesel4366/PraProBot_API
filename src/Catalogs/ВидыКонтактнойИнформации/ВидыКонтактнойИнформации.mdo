@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f3b8d6e3-3bf2-4ba6-b2e5-b2dabdb270e4" extendedConfigurationObject="782cb93d-36e6-4923-b2b6-75caa3459cd6">
+  <producedTypes>
+    <objectType typeId="9e6db58f-dd68-4a69-8062-82d2b41760dc" valueTypeId="1c1f530b-a37f-4dac-aaa6-4ebdf0edb22e"/>
+    <refType typeId="c7ec46da-9e6c-46d3-a147-33c6f3773d3d" valueTypeId="7f9af729-b67d-40fb-b2bb-c544bcff38d7"/>
+    <selectionType typeId="0c55f186-cff1-4d53-a53c-9600e0d11689" valueTypeId="cd829e4a-937f-4f76-842b-474f25e36142"/>
+    <listType typeId="ac91921e-4285-44dd-a573-4c395869ff3f" valueTypeId="4f93e123-60c3-4a24-a1e9-bc7ee034716a"/>
+    <managerType typeId="d96d0962-a435-48ca-b73c-eca6aa857191" valueTypeId="46b00c39-75e1-4079-9b65-572e41014b3c"/>
+  </producedTypes>
+  <name>ВидыКонтактнойИнформации</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

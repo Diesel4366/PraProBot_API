@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a12d9b69-8a4e-4a19-9555-a9af55819fc3" extendedConfigurationObject="464034c1-ff86-4fe9-ac89-e359c72a9486">
+  <producedTypes>
+    <objectType typeId="1496a5a9-a1bb-401c-a1fe-454e48959161" valueTypeId="e480608e-6680-4a88-95cd-11da6591e5e4"/>
+    <refType typeId="87c2f86f-f33b-4d93-b38d-3abe0706d7e4" valueTypeId="f6e27a30-af5e-4acd-bbc0-c9fafa30b6b1"/>
+    <selectionType typeId="ac8a6470-2a8f-46b1-9499-d19e56b35d0a" valueTypeId="174f9a33-3ed7-4ee6-b65f-241b7effdd06"/>
+    <listType typeId="2b5de06d-91e0-4f01-bf23-a1d95376130d" valueTypeId="ca61990a-57ea-43ac-b7a9-10ba23b59b74"/>
+    <managerType typeId="67e15c79-edfd-4d33-928f-f530bf479b49" valueTypeId="006cecf3-5075-4d43-9550-7b1cefed9033"/>
+  </producedTypes>
+  <name>КлассификаторТНВЭД</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

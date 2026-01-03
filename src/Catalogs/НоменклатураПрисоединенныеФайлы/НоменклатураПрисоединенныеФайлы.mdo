@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e9ba90ca-5557-47e1-9890-2f28b69201ac" extendedConfigurationObject="f725380f-2b24-44de-b597-9a89883e28c0">
+  <producedTypes>
+    <objectType typeId="c6b215f2-3b24-437d-b19d-188632c78276" valueTypeId="5f2e0e2e-e066-4a50-abaa-b751b441fbdf"/>
+    <refType typeId="bd14922c-6f55-41f8-8201-4774e28d145f" valueTypeId="76e12a95-b912-49ae-aea1-cf83bc1d2268"/>
+    <selectionType typeId="4292eeca-dd45-447c-978c-14be1485c144" valueTypeId="84dd654a-0cab-405d-9e95-daca4ed1f029"/>
+    <listType typeId="d7fec8d9-ca29-4b5e-8526-5206a3eeec3d" valueTypeId="1dc1b540-42ed-4528-961f-113de1a9801e"/>
+    <managerType typeId="98766705-2868-442b-a2cf-30927eb34939" valueTypeId="0c1544eb-1295-4d99-a17e-7104deeab4ab"/>
+  </producedTypes>
+  <name>НоменклатураПрисоединенныеФайлы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="ac07849f-385f-4423-822f-b51b32f13d59" extendedConfigurationObject="3883fbad-07c5-4cac-bf43-dc808bc3c18a">
+    <name>ВладелецФайла</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Номенклатура</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d660128d-1a66-48d7-86c1-0588e951db68" extendedConfigurationObject="4b47973a-4201-41f6-9d38-8db8f8fbd5ff">
+  <producedTypes>
+    <objectType typeId="9c60596d-9f8e-4826-83e4-f9e6e95cf079" valueTypeId="b6a340d8-a75f-4a3e-8a95-d86118f9bc43"/>
+    <refType typeId="c1814896-928f-48ef-a0e0-963948c94ccb" valueTypeId="9068ff35-7652-42b8-bb22-fddfdd0e451a"/>
+    <selectionType typeId="e7f16301-3b11-4244-af41-988b1c1677b1" valueTypeId="1309a3fb-25aa-4dbd-bb09-a6da16399846"/>
+    <listType typeId="06fd7b20-b09a-42d8-b80f-2785aa616351" valueTypeId="d66d6e7b-a395-4b1c-90c5-73108ab0fbd3"/>
+    <managerType typeId="66a9ad4b-2b7e-450c-a1b1-5e4f465a8126" valueTypeId="bc313a44-58ff-400b-8c12-984f4149c798"/>
+  </producedTypes>
+  <name>СтавкиНДС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

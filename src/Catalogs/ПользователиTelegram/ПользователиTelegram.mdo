@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9c3d84fa-1c0f-430f-83bd-6d75481159e9">
+  <producedTypes>
+    <objectType typeId="5cf35bae-7c6f-48f9-b9e4-81754d0d54eb" valueTypeId="7506cfd8-590b-487c-8749-07898e118fae"/>
+    <refType typeId="087932bf-fc76-4503-a7b4-4963034564ff" valueTypeId="c210e005-aef9-4640-b82c-50ec4367d378"/>
+    <selectionType typeId="16d9c60e-bc17-4b99-8095-465aab24bd12" valueTypeId="ed44578a-fd03-4910-8c21-ec76e1b45a40"/>
+    <listType typeId="7e7f195d-9b0b-4bff-89a5-cc74b71051ee" valueTypeId="29585eb4-e125-49e9-a7e2-6bab80986907"/>
+    <managerType typeId="3f9947b1-7148-4104-9730-63b23748236c" valueTypeId="bf785704-5f02-4cff-9a15-8aa5bc9129a3"/>
+  </producedTypes>
+  <name>ПользователиTelegram</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пользователи telegram</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПользователиTelegram.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ПользователиTelegram.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="d651b3bc-67fd-465d-878f-5e134b2facbf">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0bdd3661-1224-4131-8e6d-e8cc1d4e4060">
+    <name>idTelegram</name>
+    <synonym>
+      <key>ru</key>
+      <value>Id telegram</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

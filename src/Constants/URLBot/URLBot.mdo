@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a29a98d9-34ae-49ea-b883-eaa1f93d3c80">
+  <producedTypes>
+    <managerType typeId="e87b0a74-792e-4596-964a-1ad594171467" valueTypeId="05adb416-d470-4f5c-a6af-746632ec8af7"/>
+    <valueManagerType typeId="ac786a90-5a46-499d-8215-f7b28a16e4ed" valueTypeId="e52f1d98-ce9d-4e2f-b355-d822983ea07f"/>
+    <valueKeyType typeId="62cba7a4-d54a-4994-a6a5-25cd3ffbf029" valueTypeId="7c5a2fd0-3ddb-40fa-bf96-096af3e5ff0e"/>
+  </producedTypes>
+  <name>URLBot</name>
+  <synonym>
+    <key>ru</key>
+    <value>URLBot</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

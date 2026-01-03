@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1652d887-6ddf-4a15-8868-5a6bcd7a6e92">
+  <name>ТестовыйСервис</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тестовый сервис</value>
+  </synonym>
+  <rootURL>TestService</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="2e08847f-101c-476a-a263-19be58945915">
+    <name>TestFunction</name>
+    <synonym>
+      <key>ru</key>
+      <value>Test function</value>
+    </synonym>
+    <template>/*</template>
+    <methods uuid="9da0248c-f087-4bb5-b427-e007fc53018c">
+      <name>POST</name>
+      <synonym>
+        <key>ru</key>
+        <value>POST</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>TestFunctionPOST</handler>
+    </methods>
+    <methods uuid="cf2d1ea9-d651-4190-8320-805d861de17f">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>TestFunctionGET</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

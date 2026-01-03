@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6a87c4e6-d290-45af-98c8-86cf9593ee57" extendedConfigurationObject="c53559ac-4524-4a21-be89-9a224b6defd4">
+  <producedTypes>
+    <objectType typeId="752e28d5-8a05-47a8-a338-1b18951e60f5" valueTypeId="437725bb-b592-4315-ab36-313def03e82b"/>
+    <refType typeId="373dba7d-9e3b-4176-90cb-e167895fa69b" valueTypeId="fca7cfb9-6344-4ea6-8921-73b004cec7c0"/>
+    <selectionType typeId="687c0560-71b8-4bbd-9e5f-7a4e5c68e8e1" valueTypeId="0dffe8a5-ee8a-4d69-b8b7-d7e2c41a04f4"/>
+    <listType typeId="d0f8ac57-832d-4d49-9e84-6a1c46230f8d" valueTypeId="78b2e327-dcd4-4e77-9efe-72c43c4103a7"/>
+    <managerType typeId="1880e82d-828c-435e-8b24-aa056ddd8afd" valueTypeId="cdaa71c3-ed0f-4f96-a812-73471ecc879e"/>
+  </producedTypes>
+  <name>ЦеновыеГруппы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

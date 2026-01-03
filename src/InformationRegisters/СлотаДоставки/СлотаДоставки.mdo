@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c9e977cf-2ca3-43cb-a0f4-86e73ddc2196">
+  <producedTypes>
+    <selectionType typeId="ce28d29c-f46c-4ff5-b835-c24f13bc0524" valueTypeId="170691ed-8796-49f6-bab6-ca7b14f7ef64"/>
+    <listType typeId="6e1592f2-a159-4684-b872-89b795f2b5ee" valueTypeId="64cf8c0a-2290-4566-88fd-515322bf92e8"/>
+    <managerType typeId="c7abce87-83a9-4b4d-91c3-7c4063610327" valueTypeId="554fc9f3-964a-4099-8801-82f47d6bce54"/>
+    <recordSetType typeId="3272ba32-5def-47fb-900a-fec25de5a3a0" valueTypeId="89f90a3f-2316-4629-9b62-9c2a455fea3f"/>
+    <recordKeyType typeId="393ea536-712b-4639-bf41-8a2b433a1fbc" valueTypeId="2230116d-18df-41c5-b2f0-698d602a35fd"/>
+    <recordType typeId="df729b7b-1720-418c-b8df-e9dd9bb1b73d" valueTypeId="494bfe5f-a18e-4fd7-83f9-a5faa6a4e975"/>
+    <recordManagerType typeId="7bc22e2e-2850-488a-a4a8-950e9a2dd351" valueTypeId="7ce5f8ce-0cb5-45cc-bc8e-17c4fadbb67e"/>
+  </producedTypes>
+  <name>СлотаДоставки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Слота доставки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7c5aa628-49bf-4f20-b1ee-01b5fb43532f">
+    <name>Price</name>
+    <synonym>
+      <key>ru</key>
+      <value>Price</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="19bad10a-2c15-49ad-9640-0640b1be2a7f">
+    <name>start_time</name>
+    <synonym>
+      <key>ru</key>
+      <value>Start time</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Time</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ae6dc482-b2a6-4f00-8757-d2e2893000ad">
+    <name>end_time</name>
+    <synonym>
+      <key>ru</key>
+      <value>End time</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Time</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="3d1cd724-5e1b-4b6f-93a0-b52e7d399af8">
+    <name>activee</name>
+    <synonym>
+      <key>ru</key>
+      <value>Activee</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e6c875ed-2ec9-436b-b9ed-f3e4a248e14b">
+    <name>limit</name>
+    <synonym>
+      <key>ru</key>
+      <value>Limit</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a4c08a25-9268-4900-8042-e7c40b02aa58">
+    <name>zakaz</name>
+    <synonym>
+      <key>ru</key>
+      <value>Zakaz</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8042e892-a442-4e11-8d56-72faa234ad7a">
+    <name>id_sklad</name>
+    <synonym>
+      <key>ru</key>
+      <value>Id sklad</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтруктурныеЕдиницы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="705a9ff5-1ada-40f0-98fd-4b84decc1b3a">
+    <name>time</name>
+    <synonym>
+      <key>ru</key>
+      <value>Time</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="9e433a24-75b1-4265-b7e6-ebca45444d81">
+    <name>Наименование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>13</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <dimensions uuid="5c075c27-50f1-472f-8b23-cfb0f166258c">
+    <name>GUID</name>
+    <synonym>
+      <key>ru</key>
+      <value>GUID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>32</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

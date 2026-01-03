@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a90f9a6-2ada-41a4-9e69-48c0282110e1">
+  <name>Telegram</name>
+  <synonym>
+    <key>ru</key>
+    <value>Telegram</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.РаботаСTelegram</content>
+  <content>InformationRegister.SKU</content>
+  <content>Catalog.ПользователиTelegram</content>
+  <content>DataProcessor.Тест</content>
+</mdclass:Subsystem>

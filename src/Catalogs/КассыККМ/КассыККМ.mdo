@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6bab1b5e-65b9-49df-b35d-46e9b269bf10" extendedConfigurationObject="2dd69f18-777d-4dca-89dc-707359ec3078">
+  <producedTypes>
+    <objectType typeId="93d52989-172d-43db-85ac-fa4b75141c11" valueTypeId="9a0f2151-0051-400f-a1f6-0059857e0a6f"/>
+    <refType typeId="8f9a3112-7e18-4115-a7f5-be7e92180612" valueTypeId="7caaa216-80ed-4308-bee7-9c53b17f756c"/>
+    <selectionType typeId="4e95cd8f-7d9e-447b-9b08-04e21b20d89f" valueTypeId="64661dca-74b4-4fe3-aa4b-3acd461c8274"/>
+    <listType typeId="69051453-3b19-4b05-a077-3f46131f3ac9" valueTypeId="fae00c4f-485e-4b5c-aef6-5e1745f60482"/>
+    <managerType typeId="08f628ef-043d-4a36-bb09-8844c3e3e9f7" valueTypeId="a6f42274-c622-4e46-8ad6-820f5d616724"/>
+  </producedTypes>
+  <name>КассыККМ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

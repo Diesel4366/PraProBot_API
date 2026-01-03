@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="afc60f5c-df50-4b3a-8852-926bf110ed78" extendedConfigurationObject="e914054e-52e0-4ba3-af67-236d3ac1e2d5">
+  <producedTypes>
+    <objectType typeId="a82278b5-41a8-4204-b592-9dee909fb68d" valueTypeId="e111aaca-646a-4a03-b486-a73cac8fe0e5"/>
+    <refType typeId="95fb8af0-9175-451b-b463-65b2f1f43825" valueTypeId="857ca549-2eeb-4d24-b8ce-dc8974cfc73d"/>
+    <selectionType typeId="81612c9b-2f20-46d0-93e6-5603ed15cbbd" valueTypeId="06bb3a17-99cb-402f-9b2b-2e25e1e717cd"/>
+    <listType typeId="edd2373e-91db-4da3-a42a-5b7b2e1fd977" valueTypeId="793e077a-5fe0-4f07-a44d-69d947bf0152"/>
+    <managerType typeId="e1425d3c-0819-4558-9fb3-304b670893ab" valueTypeId="6f1d4350-33a4-4e10-906a-496a22960cef"/>
+  </producedTypes>
+  <name>ВидыАлкогольнойПродукции</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

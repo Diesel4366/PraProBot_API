@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="610bbc1f-58e1-4337-af68-dab2edf6cac3">
+  <producedTypes>
+    <managerType typeId="0f88752b-068e-46a5-bb07-bf50e8652767" valueTypeId="3a7904ae-d015-46a1-8a87-ee50307c0ade"/>
+    <valueManagerType typeId="ac8b15cb-736a-4a01-8221-d09b6990a7eb" valueTypeId="6a669fff-337a-4dfb-b72c-9cae48814934"/>
+    <valueKeyType typeId="5d449202-5ad7-4dfc-a46d-1258328450ba" valueTypeId="8a12292d-c3c0-4b26-a41e-2df65e3b82c4"/>
+  </producedTypes>
+  <name>SKU</name>
+  <synonym>
+    <key>ru</key>
+    <value>SKU</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

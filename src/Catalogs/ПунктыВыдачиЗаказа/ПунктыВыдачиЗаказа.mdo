@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="052b3a3c-1ac2-440f-bf1e-d4b2d1572a14" extendedConfigurationObject="148b1787-6cef-4ebc-a95c-c4a34aa3f4b5">
+  <producedTypes>
+    <objectType typeId="1ead3a58-677c-4d10-a1f3-237ccecb39dd" valueTypeId="4585dac0-991e-4656-97e9-a3efba4970db"/>
+    <refType typeId="6f96bbb5-887b-4a35-913b-95d8009efa79" valueTypeId="4ec7e47d-ad32-4b2d-ba93-05bc601c01c5"/>
+    <selectionType typeId="aa360235-6849-4921-ae74-d47c4fb72b84" valueTypeId="d86cbc92-0783-4e37-a0ad-ff2d2e5e47c5"/>
+    <listType typeId="6f00e910-5be1-49d9-bbf6-58b783b45fec" valueTypeId="73620a3a-c19c-484b-aa06-921a45d6b1d4"/>
+    <managerType typeId="ae538178-ee73-42d0-92b1-3c08fbf1111f" valueTypeId="0ebe53c4-4b56-4800-81ec-ca5c29c46b55"/>
+  </producedTypes>
+  <name>ПунктыВыдачиЗаказа</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ef78ce55-f92a-4214-96ca-169d221497c9">
+  <producedTypes>
+    <objectType typeId="79885c00-d090-4b7a-b6c7-b2b746cc89bd" valueTypeId="877ad4bc-7b5e-4b43-b362-7301acf83cfe"/>
+    <managerType typeId="af22d884-4499-4aff-88bd-6b130e63b493" valueTypeId="3ea45589-41d7-41e0-b10a-e1ce865b44ed"/>
+  </producedTypes>
+  <name>РаботаСTelegram</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с telegram</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.РаботаСTelegram.Form.Форма</defaultForm>
+  <attributes uuid="46675e12-206f-4015-b50f-9693540966f0">
+    <name>URLBot</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLBot</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0aac7ea7-80b6-4562-ba16-f6fd7c5dbd1c">
+    <name>Адрес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="91e44b5c-3925-4316-86f4-5b3fc1645129">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

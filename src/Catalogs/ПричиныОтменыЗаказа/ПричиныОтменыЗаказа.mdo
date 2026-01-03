@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a1ad7186-e0ef-438b-a468-6b3c0d16db0c" extendedConfigurationObject="55483b17-d542-4cbd-b3fb-8d976b5bd6ea">
+  <producedTypes>
+    <objectType typeId="f123df31-4eff-4220-b0e7-703217ccbb69" valueTypeId="6c1ad34d-ffe1-4898-a8b3-452a3aa0f7e8"/>
+    <refType typeId="18970d13-f276-4e1e-ab90-6a4f13a70d23" valueTypeId="557e8a22-af4b-4a5c-9c57-3fe8ab545a37"/>
+    <selectionType typeId="ca6eb48d-6ec1-419e-bff1-f1716f80f090" valueTypeId="c6e5384f-5ca0-4819-9371-cef5ee35cd11"/>
+    <listType typeId="45e58866-94fc-438b-97cd-64b8628396a3" valueTypeId="5163faeb-4139-4aea-b5c3-3fbdfc4c4da0"/>
+    <managerType typeId="e4076168-eb5a-4305-ad0c-3f8d2f9c0926" valueTypeId="c94f4580-c8a8-4c13-9b36-7f9697bd9b13"/>
+  </producedTypes>
+  <name>ПричиныОтменыЗаказа</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

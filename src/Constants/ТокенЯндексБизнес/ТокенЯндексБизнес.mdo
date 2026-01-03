@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be2badb0-971b-48a4-8da6-06d72f22cc05">
+  <producedTypes>
+    <managerType typeId="4edc8ea9-a336-4fc6-a32c-0d23ed2226df" valueTypeId="acf2e6c1-12f1-43ff-951e-6f60414c2d99"/>
+    <valueManagerType typeId="f0596926-8029-4acf-bb10-cb454cb2c7ee" valueTypeId="113ceb9f-b3f9-4974-ab40-c3aad393c3e0"/>
+    <valueKeyType typeId="b433c08f-6dfe-46bc-a646-97ac72c67bce" valueTypeId="cd4b4a9f-e03a-431f-bd71-f53a49d77e29"/>
+  </producedTypes>
+  <name>ТокенЯндексБизнес</name>
+  <synonym>
+    <key>ru</key>
+    <value>Токен яндекс бизнес</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

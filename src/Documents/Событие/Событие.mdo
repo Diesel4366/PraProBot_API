@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fd10e452-d0bf-48dc-9d1a-a2ce2fa6ddf6" extendedConfigurationObject="571e1bd9-0f64-4a05-a276-dba4fe242ad0">
+  <producedTypes>
+    <objectType typeId="5fcbba4e-5097-497b-9c3e-8dda17931ced" valueTypeId="10368872-a1e7-4e35-ba2e-a0b8e7af8a6a"/>
+    <refType typeId="e2609f49-bab4-4e55-a6dd-0fb3f9b026ad" valueTypeId="66fa7575-2921-4c42-87c6-17f570dad2a0"/>
+    <selectionType typeId="80560fab-7be2-4dee-a4cc-bdcf5ea53e1b" valueTypeId="63f7285d-649c-4573-a8d7-df1a95eff1b0"/>
+    <listType typeId="f423cdaa-4c87-4b94-a20e-7c637842a0b8" valueTypeId="ef5c4722-6117-40b4-840f-6c6b3175eebc"/>
+    <managerType typeId="8e41a708-47c6-474d-8dc9-f108741aef71" valueTypeId="cf1a6b63-d0d4-4cb4-a208-6747c7ba0dfd"/>
+  </producedTypes>
+  <name>Событие</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

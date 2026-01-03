@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f953b8f-c016-4151-aa86-85fda57522b6">
+  <producedTypes>
+    <managerType typeId="6301a6f4-d1f0-4e0c-96e8-ccfa1158206f" valueTypeId="fa0dc976-148e-4562-8f1a-0f502e852c46"/>
+    <valueManagerType typeId="3e7c81b3-eb31-438a-9e9a-5f6d1a3d0768" valueTypeId="ca5b8cf4-2bb8-4ab2-888e-2480b8f701d3"/>
+    <valueKeyType typeId="a81bf39b-806b-4177-9c98-2417ea5d2cf9" valueTypeId="42c23219-b8c6-447a-bcbf-265c991798f6"/>
+  </producedTypes>
+  <name>ТокенЯндексКарты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Токен яндекс карты</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

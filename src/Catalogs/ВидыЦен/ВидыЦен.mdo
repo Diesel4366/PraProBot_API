@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7c05738c-21c8-4e15-a89b-d33c22e38275" extendedConfigurationObject="5ae16e4d-0888-4826-96cf-8cbc3b23e9ab">
+  <producedTypes>
+    <objectType typeId="8535ebb8-3066-4ba0-822f-99a8d87a2410" valueTypeId="4b6a2996-c335-4fdc-8fea-5e4c251867a8"/>
+    <refType typeId="2a9de786-6b2b-47ee-aa3e-1b230c8bfe4e" valueTypeId="75d90ccc-4722-46dd-a6ce-f8e58f71c2b5"/>
+    <selectionType typeId="d2ea0f2c-6f7d-4088-84ea-d7ed9d398849" valueTypeId="448f05fc-6810-4f62-b3a8-a95b7eaf9857"/>
+    <listType typeId="b27a35a9-b74a-4a6d-ac77-df9014d1fba6" valueTypeId="5b6d61d5-0133-495a-adc2-886eee880980"/>
+    <managerType typeId="0f11b40d-bb5c-4839-9ec3-c01294015b7d" valueTypeId="ddbed680-bbad-46d8-b173-d724a8e4fef0"/>
+  </producedTypes>
+  <name>ВидыЦен</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

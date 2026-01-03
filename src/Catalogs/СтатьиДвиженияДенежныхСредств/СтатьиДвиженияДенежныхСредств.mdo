@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a19dc3fd-8c42-43f3-8b37-606923ce6d67" extendedConfigurationObject="c18aed98-9a38-4a4f-bee4-1b6977344491">
+  <producedTypes>
+    <objectType typeId="5328ec99-b54b-4c22-a750-d3c51665f4ae" valueTypeId="a5a90ec2-636b-454d-ba9e-ef5c3f9875ee"/>
+    <refType typeId="005f4662-e18f-4856-938f-ebfc5e361a0f" valueTypeId="a0e8112b-7646-4b80-8e6f-94a8571d57b0"/>
+    <selectionType typeId="98b8d89e-189a-4978-8246-82fb6b39e51b" valueTypeId="549f3fd2-ee14-4b6b-9346-d43e56becb0a"/>
+    <listType typeId="32eca7d6-aca5-48a3-8419-47c98ebfae57" valueTypeId="456b00b7-6194-41ef-a274-b05f00034679"/>
+    <managerType typeId="a0780976-9a99-481a-8717-d1ffec04d71c" valueTypeId="fce9d823-3656-489e-86ed-f6af9bb740dc"/>
+  </producedTypes>
+  <name>СтатьиДвиженияДенежныхСредств</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

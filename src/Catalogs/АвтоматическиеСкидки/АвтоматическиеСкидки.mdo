@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="397d5a3c-8260-4fd3-9ac7-81637885743f" extendedConfigurationObject="f0d422a3-3ee7-47d6-883c-247b0356aa34">
+  <producedTypes>
+    <objectType typeId="9255dc6d-9e49-4206-bfbb-1cbf388e7b05" valueTypeId="f0844caf-0118-4dbd-bcc8-b296d6f9b6b6"/>
+    <refType typeId="3ec7cc26-a64f-4283-9362-58df2ab85d77" valueTypeId="8b90bf22-2d53-4545-95de-b334aca7cee8"/>
+    <selectionType typeId="2fa9f8b7-7df3-40cf-bb57-3b055bb2bd3a" valueTypeId="b1c99b71-3ccd-4ffe-8adf-3489c8aa32fd"/>
+    <listType typeId="5312ab91-26df-4b7a-94d3-bda303eff68b" valueTypeId="c89e454a-67e3-4424-bb58-b37a21e41959"/>
+    <managerType typeId="9bc4c282-502f-44eb-9444-db2b35b0d3f0" valueTypeId="959b4d42-a994-4e0e-a771-dca35a2cc7fb"/>
+  </producedTypes>
+  <name>АвтоматическиеСкидки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>
